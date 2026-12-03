@@ -13,17 +13,28 @@ Le projet Autogramm est constitué de quatre partenaires principaux:
   * Iris Eshkol-Taravella
   * Loic Grobol
   * Florence Villoing
+  * Aleksandra Miletić
+  * Pegah Faghiri (postdoc Autogramm 2026)
   * Aude Da Cruz Lima (ingénieur)
   * Kirian Guiller (doctorant)
-  * Santiago Herrera (doctorant)
-  * Qishen Wu (doctorant)
+  * Santiago Herrera (stagiare M2 2022, doctorant)
+  * Qishen Wu (stagiaire M22022, doctorant)
   * Emmett Strickland (doctorant)
   * Siriluck Rattananiyomkul (doctorante)
-  * Julie Halbout (stagiaire M1 2022)
+  * Althea Löfgren (doctorante)
+  * Julie Halbout (stagiaire M1 2022, M2 2023)
   * Aurélien Said Housseini (stagiaire M1 2022)
   * Diego Rossini (stagiaire M1 2023)
   * Mathilde Charlet (stagiaire M1 2023)
-  * Ilham Benayad (administratrice)
+  * Maria Paz Botero (stagiaire M1 2024, M2 2025)
+  * Madalina Silai (stagiaire M1 2024, M2 2025, doctorante)
+  * Léna Brun (stagiaire M1 2025)
+  * Simeng Song (stagiaire M1 2025)
+  * Papa Hamatt Touré (stagiaire M2 2025)
+  * Achille Lacroix (stagiaire M1 2026)
+  * Morgane Bona (stagiaire M1 2026)
+  * Myriam Ben Hadj Sghaier (stagiaire M1 2026)
+  * Laura Malossi (administratrice)
  
 * [Lacito](https://www.lacito.cnrs.fr/)
   * Sylvain Loiseau (responsable)
@@ -33,6 +44,7 @@ Le projet Autogramm est constitué de quatre partenaires principaux:
   * Agnès Henri
   * Paulette Roulon
   * Camille Simon
+  * Aleksandra Miletić (postdoc Autogramm 2024)
   * Salomé Chandora (stagiaire M1 2022)
   * Katharine Jiang (stagiaire M1 2022)
   * Agathe Wallet (stagiaire M1 2023)
@@ -42,11 +54,11 @@ Le projet Autogramm est constitué de quatre partenaires principaux:
  
 * [Lisn](https://www.lisn.upsaclay.fr/)
   * Kim Gerdes (responsable)
-  * Gilles Adda
   * Caio Corro
   * Marc Evrard
   * Agata Savary
   * François Yvon
+  * Pegah Faghiri (postdoc Autogramm 2025)
   * Ziqian Peng (stagiaire M1 2022)
   * Lili Lu (stagiaire M2 2022)
   * Claudel Pierre-Louis (stagiaire M2 2023)
@@ -58,7 +70,8 @@ Le projet Autogramm est constitué de quatre partenaires principaux:
   * Karën Fort
   * Gaël Guibon
   * Guy Perrier
-  * Khensa Amani Daoudi (ingénieure)
+  * Khensa Amani Daoudi (ingénieure Autogramm 2022-2024)
+  * Ramy Amrani (ingénieur Autogramm 2025-2026)
   * Julie Halbout (stagiaire M2 2023)
  
 Autres partenaires
@@ -69,6 +82,9 @@ Autres partenaires
   * Paulette Roulon-Doko
   * Martine Vanhove
   * Valentin Vydrine
+  * Natalia Cáceres (postdoc)
+  * Rozenn Guérois
+  * Katya Aplonova
   * Christian Chanard (ingénieur)
   * Uyên-To Rabier (ingénieur)
 
@@ -86,10 +102,12 @@ Autres membres
   * Yoan Dupont (Lattice, Paris Cité)
   * Berthold Crysmann (LLF, U. de Paris)
   * Rayan Ziane (Crisco, Caen)
+  * Natasha Romanova (Crisco, Caen)
   * Johannes Heinecke (Orange)
   * Julie Glikman (LiLPa, Strasbourg)
   * Nicolas Mazziotta (U. de Liège)
   * Sophie Prevost (Lattice, Paris)
   * Serge Fleury (Clesthia, Paris 3)
   * Mohamed Galal (U. de Sohag, Egypte)
+  * François Copin
 
