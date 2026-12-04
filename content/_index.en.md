@@ -19,7 +19,7 @@ The goal of this project is to automate, as far as possible, the extraction of d
 
 As these grammatical descriptions are induced from a corpus, they contain quantitative information associated with each observation made on that corpus, as well as relevant examples extracted from it.
 
-The project also promotes the development of treebanks for under-endowed languages, in order to extract quantitative descriptive grammars for these languages. The project uses the annotation scheme [SUD](https://surfacesyntacticud.github.io/) (Surface-syntactic Universal Dependencies), the query tool [Grew-match](http://universal.grew.fr/) and the annotation tool [ArboratorGrew](https://arborator.github.io/).
+The project also promotes the development of treebanks for under-endowed languages, in order to extract quantitative descriptive grammars for these languages. The project uses the annotation scheme [SUD](https://surfacesyntacticud.github.io/) (Surface-syntactic Universal Dependencies), the query tool [Grew-match](https://universal.grew.fr/) and the annotation tool [ArboratorGrew](https://arborator.github.io/).
 
 # Events 
 
