@@ -1,0 +1,5 @@
+{{ $ctx := . }}
+{{ with $.Site.DisqusShortname }}
+  {{ if ne . "yourdiscussshortname" }}
+  {{ end }}
+{{ end }}
